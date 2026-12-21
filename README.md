@@ -23,7 +23,7 @@ Android TV'ye Nasıl Kurulur?
 Yöntem 1: Downloader Uygulaması ile (En Kolay)
 Android TV'nizde Google Play Store'dan Downloader by AFTVnews uygulamasını açın.
 TV ayarlarından Ayarlar → Uygulamalar → Güvenlik ve Kısıtlamalar → Bilinmeyen Kaynaklar bölümünden Downloader için izin verin.
-Downloader adres çubuğuna bu sayfadaki Releases bölümündeki .apk indirme linkini (veya paylaşılan kısa kodu) yazıp Go tuşuna basın.
+Downloader adres çubuğuna 6780848 kodunu yazıp Go tuşuna basın.
 İndirme bitince Yükle seçeneğine tıklayın.
 Yöntem 2: USB Bellek veya "Send Files to TV" ile
 Güncel .apk dosyasını bilgisayarınıza veya telefonunuza indirin.
