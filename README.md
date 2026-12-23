@@ -12,7 +12,7 @@
 En güncel beta sürümünü sağdaki **[Releases](../../releases)** bölümünden indirebilirsiniz:
 
 - **Dosya:** `IPTV-Oynatici-v1.0.0-beta.1.apk`
-- **Downloader Kısa Kodu:** `6780848`
+- **Downloader Kısa Kodu:** `4644975`
 - **Minimum Android Sürümü:** Android 7.0+ (Android TV / Google TV)
 
 ---
